@@ -2,7 +2,7 @@ package Applications.SubscriptionTracker;
 
 
 // Creation Date: September 30, 2026. at 6:18 PM
-// Last Modified: November 27, 2026. at 11:46 PM
+// Last Modified: November 28, 2026. at  1:51 PM
 
 import java.util.HashSet;
 
@@ -81,10 +81,6 @@ public class SubscriptionTrackerData { // implements Application
     public boolean getEmptyPassword() {
         return EmptyPassword;
     }
-    public void setPassword(String HashedPassword) {
-        this.Password = HashedPassword;
-        this.EmptyPassword = false;
-    }
 
     //==========SETTERS==========\\ NOTE: CHANGES THE VARIABLES ON THIS FILE
     // [SECURITY]
@@ -99,6 +95,10 @@ public class SubscriptionTrackerData { // implements Application
     }
     public void logOut() {
         LoggedIn = false;
+    }
+    public void setPassword(String HashedPassword) {
+        this.Password = HashedPassword;
+        this.EmptyPassword = false;
     }
 
     // [DATA MANAGEMENT]
