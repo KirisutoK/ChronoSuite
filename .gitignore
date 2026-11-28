@@ -1,5 +1,5 @@
 # IGNORE SAVES (save files, logs and password hashes)
-/Saves/
+/Saves/*
 
 # IGNORE COMPILED FILES
 *.class
