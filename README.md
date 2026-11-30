@@ -2,7 +2,7 @@
 
 A multi-application **Java console productivity suite** built around the Java **Date and Time API**. Track life milestones and subscriptions, with password-protected **JSON save files** and per-file activity logs.
 
-> **Status:** Work in progress. This is the CLI (console) version of ChronoSuite.
+> **Status:** ⏸️ Paused at v1.0. The MileStone Tracker and Subscription Tracker are complete. I paused development to focus on learning data structures and algorithms.
 
 ---
 
@@ -10,9 +10,9 @@ A multi-application **Java console productivity suite** built around the Java **
 
 | App | Status | What it does |
 |-----|--------|--------------|
-| **MileStone Tracker** | ✅ Working | Tracks **age-based** milestones (e.g., "Age 21: graduate college") and **day-based** milestones (e.g., "Day 10,000 alive"), calculated from your birthday |
-| **Subscription Tracker** | ✅ Working | Stores subscriptions with name, price, billing cycle and start date (today or an earlier date) |
-| **Work Hours Tracker** | 🚧 Planned | Clock-in/clock-out logger with daily totals, overtime flags and weekly summaries |
+| **MileStone Tracker** | ✅ Complete | Tracks **age-based** milestones (e.g., "Age 21: graduate college") and **day-based** milestones (e.g., "Day 10,000 alive"), calculated from your birthday |
+| **Subscription Tracker** | ✅ Complete | Stores subscriptions with name, price, billing cycle and start date, and calculates your total **monthly and yearly cost** |
+| **Work Hours Tracker** | ⏸️ Not started | Clock-in/clock-out logger with daily totals, overtime flags and weekly summaries |
 
 ---
 
@@ -44,7 +44,7 @@ ChronoSuite/
 │   ├── Application.java
 │   ├── MileStoneTracker/          # Milestone logic, data class + menu
 │   ├── SubscriptionTracker/       # Subscription logic, data classes + menu
-│   └── WorkHoursTracker/          # Planned
+│   └── WorkHoursTracker/          # Not started
 └── Misc/
     ├── DataManager.java           # Age calculation and password hashing
     ├── FileManager.java           # Creating, loading and saving JSON files
@@ -172,8 +172,14 @@ You should see **Enter Username:**. After entering your username and birthday, t
 - [x] Migrate saves from Java serialization to JSON (Gson + custom `LocalDate` adapter)
 - [x] Hash passwords with SHA-256
 - [x] Subscription Tracker (console + JSON)
-- [ ] Package as a standalone `.exe`
+- [x] Monthly and yearly cost totals
+- [x] Split each app's menu into its own file; `Menu.java` is the single entry point
+
+**Future ideas (if I come back to it):**
 - [ ] Work Hours Tracker
+- [ ] One shared file menu for all apps (less duplicate code)
+- [ ] JUnit tests
+- [ ] Package as a standalone `.exe`
 
 ---
 
